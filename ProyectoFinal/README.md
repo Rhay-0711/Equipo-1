@@ -10,7 +10,7 @@ Proyecto final - Equipo 1
 | Jocabed Peña Valenzuela | jocabedpenav@gmail.com| Interfaz y vista de los parqueos |
 | Rayan Pimentel Ventura  | Pimentelventurarayan@gmail.com | Creación de la base de datos y conexión en el proyecto |
 | Jimmy Daniel Mármol  | jimmy.dmh@gmail.com| Apartado de historial |
-| Rainiel Catalino Hernandez raycata0711@gmail.com | Generación de tickets y salida de estos |
+| Rainiel Catalino Hernandez | raycata0711@gmail.com | Generación de tickets y salida de estos |
 
 ## Capturas
 
