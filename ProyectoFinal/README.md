@@ -18,10 +18,10 @@ Proyecto final - Equipo 1
 ![Principal](imagenes/principal.jpeg)
 
 ### Vista de parqueos
-![Vistas](imagenes/vistas. jpeg)
+![Vistas](imagenes/vistas.jpeg)
 
 ### Historial
-![Historial](imagenes/historial. jpeg)
+![Historial](imagenes/historial.jpeg)
 
 ---
 
